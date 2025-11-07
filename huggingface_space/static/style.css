@@ -1,0 +1,48 @@
+/* huggingface_space/static/style.css */
+body {
+    font-family: "Inter", "Noto Nastaliq Urdu", sans-serif;
+    background: radial-gradient(circle at 20% 20%, #1f2937 0%, #111827 100%);
+    color: #f9fafb;
+  }
+  
+  h1 {
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+  }
+  
+  .subtitle {
+    margin-top: 0;
+    color: #d1d5db;
+  }
+  
+  .token-chip {
+    display: inline-block;
+    margin: 0 0.25rem 0.35rem 0;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    color: #111827;
+    white-space: pre-wrap;
+  }
+  
+  .gradio-container {
+    background: transparent;
+  }
+  
+  .gradio-container .block {
+    background: rgba(17, 24, 39, 0.65);
+    border-radius: 18px;
+    backdrop-filter: blur(18px);
+  }
+  
+  textarea, input, .gr-textbox textarea {
+    font-family: "Inter", "Noto Nastaliq Urdu", sans-serif;
+  }
+  
+  .dataframe td, .dataframe th {
+    color: #f3f4f6;
+  }
+  
+  .dataframe tr:nth-child(even) {
+    background: rgba(30, 41, 59, 0.6);
+  }
